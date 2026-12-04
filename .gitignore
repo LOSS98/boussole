@@ -48,13 +48,3 @@ app.*.map.json
 key.properties
 *.jks
 *.keystore
-
-# Private / school documents
-docs/*.pdf
-docs/*.pptx
-docs/~$*
-docs/SOUTENANCE.md
-docs/FICHIERS.md
-.idea/
-*.iml
-.DS_Store
